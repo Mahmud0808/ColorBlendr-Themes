@@ -1,0 +1,20 @@
+{
+  "id": "titanium-aurora-wnozjq",
+  "schemaVersion": 1,
+  "name": "Titanium Aurora",
+  "description": "Modern, balanced, technical and high-quality.",
+  "author": "Neucher",
+  "style": "CMF",
+  "seedColor": "#5378C9",
+  "secondaryColor": "#748494",
+  "tertiaryColor": "#399F91",
+  "accentSaturation": 100,
+  "backgroundSaturation": 100,
+  "backgroundLightness": 100,
+  "accurateShades": true,
+  "colorSpecVersion": 2,
+  "pitchBlack": false,
+  "tintText": false,
+  "engineVersion": 2,
+  "createdAt": 1796046975
+}
