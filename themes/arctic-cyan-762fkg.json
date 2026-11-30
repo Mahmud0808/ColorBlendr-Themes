@@ -1,0 +1,20 @@
+{
+  "id": "arctic-cyan-762fkg",
+  "schemaVersion": 1,
+  "name": "Arctic Cyan",
+  "description": "Cool cyan with steel blue and violet contrast.",
+  "author": "Neucher",
+  "style": "CMF",
+  "seedColor": "#009DBB",
+  "secondaryColor": "#647D98",
+  "tertiaryColor": "#8273D1",
+  "accentSaturation": 100,
+  "backgroundSaturation": 100,
+  "backgroundLightness": 100,
+  "accurateShades": true,
+  "colorSpecVersion": 2,
+  "pitchBlack": false,
+  "tintText": false,
+  "engineVersion": 2,
+  "createdAt": 1796046960
+}
