@@ -1,0 +1,20 @@
+{
+  "id": "cyber-velvet-41hw9b",
+  "schemaVersion": 1,
+  "name": "Cyber Velvet",
+  "description": "High-contrast, bright setup with deep dark backgrounds for OLED displays.",
+  "author": "Neucher",
+  "style": "CMF",
+  "seedColor": "#8B5CF6",
+  "secondaryColor": "#EC4899",
+  "tertiaryColor": "#10B981",
+  "accentSaturation": 135,
+  "backgroundSaturation": 120,
+  "backgroundLightness": 80,
+  "accurateShades": true,
+  "colorSpecVersion": 2,
+  "pitchBlack": false,
+  "tintText": false,
+  "engineVersion": 2,
+  "createdAt": 1796318715
+}
