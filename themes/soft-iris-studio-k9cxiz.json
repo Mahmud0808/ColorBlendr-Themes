@@ -1,0 +1,20 @@
+{
+  "id": "soft-iris-studio-k9cxiz",
+  "schemaVersion": 1,
+  "name": "Soft Iris Studio",
+  "description": "Soft, airy and subtle – uses low contrast for particularly smooth material 3 transitions.",
+  "author": "Neucher",
+  "style": "CMF",
+  "seedColor": "#9F8FEF",
+  "secondaryColor": "#F2A2C0",
+  "tertiaryColor": "#7ED4C8",
+  "accentSaturation": 85,
+  "backgroundSaturation": 130,
+  "backgroundLightness": 112,
+  "accurateShades": true,
+  "colorSpecVersion": 2,
+  "pitchBlack": false,
+  "tintText": false,
+  "engineVersion": 2,
+  "createdAt": 1796634400
+}
