@@ -1,0 +1,20 @@
+{
+  "id": "electric-fuchsia-jelly-yrdsvd",
+  "schemaVersion": 1,
+  "name": "Electric Fuchsia & Jelly",
+  "description": "High-energy neon pink and fresh mint accents against an almost neutral, low-saturation background so it stays vibrant without causing eye strain.",
+  "author": "Neucher",
+  "style": "CMF",
+  "seedColor": "#E62E8A",
+  "secondaryColor": "#8E7CC3",
+  "tertiaryColor": "#3ED6A4",
+  "accentSaturation": 130,
+  "backgroundSaturation": 20,
+  "backgroundLightness": 92,
+  "accurateShades": true,
+  "colorSpecVersion": 2,
+  "pitchBlack": false,
+  "tintText": false,
+  "engineVersion": 2,
+  "createdAt": 1796729015
+}
