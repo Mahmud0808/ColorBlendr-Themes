@@ -1,0 +1,32 @@
+{
+  "id": "line-yellow-xkan3j",
+  "schemaVersion": 2,
+  "name": "Line Yellow",
+  "description": "Simple Theme, uses the LineageOS colors in parts of the UI. Best suited for environments that should look similar to stock.",
+  "author": "jbec",
+  "style": "TONAL_SPOT",
+  "seedColor": "#001810",
+  "secondaryColor": "#E0D7A1",
+  "tertiaryColor": "#BCDCB2",
+  "accentSaturation": 84,
+  "backgroundSaturation": 138,
+  "backgroundLightness": 63,
+  "accurateShades": true,
+  "colorSpecVersion": 0,
+  "pitchBlack": false,
+  "tintText": true,
+  "colorOverrides": {
+    "system_accent1_700": "#00390D",
+    "system_accent1_900": "#001E10",
+    "system_accent2_800": "#0B110C",
+    "system_accent3_900": "#0E2104"
+  },
+  "tokenOverrides": {
+    "light": {},
+    "dark": {
+      "widget_background": "#FF000000"
+    }
+  },
+  "engineVersion": 2,
+  "createdAt": 1797773166
+}
