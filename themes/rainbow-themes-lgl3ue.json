@@ -1,0 +1,21 @@
+{
+  "id": "rainbow-themes-lgl3ue",
+  "schemaVersion": 2,
+  "name": "Rainbow Themes",
+  "description": "next coming theme :)",
+  "author": "2026",
+  "style": "VIBRANT",
+  "seedColor": "#FF0000",
+  "secondaryColor": "#FF0000",
+  "tertiaryColor": "#0000FF",
+  "accentSaturation": 200,
+  "backgroundSaturation": 200,
+  "backgroundLightness": 200,
+  "accurateShades": true,
+  "colorSpecVersion": 0,
+  "pitchBlack": true,
+  "tintText": true,
+  "pitchBlackContainers": true,
+  "engineVersion": 2,
+  "createdAt": 1797881452
+}
