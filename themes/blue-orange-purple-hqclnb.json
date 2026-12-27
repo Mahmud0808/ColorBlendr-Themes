@@ -1,0 +1,31 @@
+{
+  "id": "blue-orange-purple-hqclnb",
+  "schemaVersion": 2,
+  "name": "Blue Orange Purple",
+  "description": "CMF theme using a mix of warm and cold colors",
+  "author": "Jony Z. Butts",
+  "style": "CMF",
+  "seedColor": "#5179A9",
+  "secondaryColor": "#A679D3",
+  "tertiaryColor": "#F5BA54",
+  "accentSaturation": 200,
+  "backgroundSaturation": 0,
+  "backgroundLightness": 0,
+  "modeSpecificThemes": true,
+  "accentSaturationLight": 200,
+  "backgroundSaturationLight": 100,
+  "backgroundLightnessLight": 100,
+  "accurateShades": true,
+  "colorSpecVersion": 2,
+  "pitchBlack": false,
+  "tintText": false,
+  "tokenOverrides": {
+    "light": {},
+    "dark": {
+      "background": "system_neutral1_700",
+      "surface": "system_neutral1_800"
+    }
+  },
+  "engineVersion": 2,
+  "createdAt": 1798387096
+}
