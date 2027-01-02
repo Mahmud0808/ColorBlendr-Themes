@@ -17,7 +17,7 @@
   "tintText": true,
   "engineVersion": 2,
   "colorOverrides": {
-    "system_accent1_100": "#FABDDB",
+    "system_accent1_100": "#7A3E9A",
     "system_accent1_200": "#ff69b8",
     "system_accent1_600": "#ff9dcf",
     "system_accent1_700": "#d9438d",
@@ -34,7 +34,7 @@
     "system_accent3_800": "#2c1a00",
     "system_accent3_900": "#2c1a00",
     "system_neutral1_100": "#fdf5fa",
-    "system_neutral1_800": "#4E1D42",
+    "system_neutral1_800": "#FABDDB",
     "system_neutral1_900": "#1a121b",
     "system_neutral1_1000": "#09060a",
     "system_neutral2_200": "#dbc8d6",
@@ -47,7 +47,9 @@
   },
   "tokenOverrides": {
     "light": {
-      "inverse_surface": "#FF873C75"
+      "inverse_surface": "#FF873C75",
+      "primary_container": "#FFFABDDB",
+      "primary_fixed": "#FFFABDDB"
     },
     "dark": {
       "background": "#FF09060A",
@@ -67,7 +69,8 @@
       "secondary_fixed": "#FF8AEFFF",
       "on_secondary_fixed_variant": "#FF00677D",
       "tertiary_fixed": "#FFFFD878",
-      "on_tertiary_fixed_variant": "#FF835300"
+      "on_tertiary_fixed_variant": "#FF835300",
+      "on_primary_container": "#FFFABDDB"
     }
   },
   "createdAt": 1798171773
