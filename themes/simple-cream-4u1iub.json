@@ -1,0 +1,18 @@
+{
+  "id": "simple-cream-4u1iub",
+  "schemaVersion": 1,
+  "name": "Simple Cream",
+  "description": "Easy on the eyes and simple.",
+  "author": "fswmae",
+  "style": "SPRITZ",
+  "seedColor": "#FDBB4B",
+  "accentSaturation": 125,
+  "backgroundSaturation": 200,
+  "backgroundLightness": 150,
+  "accurateShades": true,
+  "colorSpecVersion": 0,
+  "pitchBlack": true,
+  "tintText": true,
+  "engineVersion": 2,
+  "createdAt": 1798876447
+}
